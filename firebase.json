@@ -1,21 +1,104 @@
 {
-  "hosting": {
-    "site": "hijrahcoach-belajaragile",
-    "public": "dist",
-    "ignore": ["firebase.json", "**/.*"],
-    "cleanUrls": true,
-    "headers": [
-      {
-        "source": "/_astro/**",
-        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-      },
-      {
-        "source": "**",
-        "headers": [
-          { "key": "X-Content-Type-Options", "value": "nosniff" },
-          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-        ]
-      }
-    ]
-  }
+  "hosting": [
+    {
+      "site": "hijrahcoach-belajaragile",
+      "public": "dist",
+      "ignore": [
+        "firebase.json",
+        "**/.*"
+      ],
+      "cleanUrls": true,
+      "redirects": [
+        {
+          "source": "/beasiswa-ahc{,/**}",
+          "destination": "https://ahc.belajaragile.com/",
+          "type": 301
+        }
+      ],
+      "headers": [
+        {
+          "source": "/_astro/**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=31536000, immutable"
+            }
+          ]
+        },
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "ahc-belajaragile",
+      "public": "dist-ahc",
+      "ignore": [
+        "firebase.json",
+        "**/.*"
+      ],
+      "cleanUrls": true,
+      "redirects": [
+        {
+          "source": "/beasiswa-ahc{,/**}",
+          "destination": "/",
+          "type": 301
+        },
+        {
+          "source": "/associate-business-coach{,/**}",
+          "destination": "https://hijrahcoach.belajaragile.com/associate-business-coach",
+          "type": 301
+        },
+        {
+          "source": "/sertifikasi{,/**}",
+          "destination": "https://hijrahcoach.belajaragile.com/sertifikasi",
+          "type": 301
+        },
+        {
+          "source": "/group{,/**}",
+          "destination": "https://hijrahcoach.belajaragile.com/group",
+          "type": 301
+        },
+        {
+          "source": "/kontak{,/**}",
+          "destination": "https://hijrahcoach.belajaragile.com/kontak",
+          "type": 301
+        }
+      ],
+      "headers": [
+        {
+          "source": "/_astro/**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=31536000, immutable"
+            }
+          ]
+        },
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -24,3 +24,7 @@ Astro static site, Bahasa Indonesia. Dev server: `hijrahcoach-website` (port 432
 - [ ] Konfirmasi akreditasi PBHC (compro: "design by Hijrah Coach, accredited by MyBrain International" — posisi kalimat ambigu; saat ini ditulis "Didesain oleh Hijrah Coach")
 - [x] Logo 8 chapter AHC tampil (dari Dropbox *AHC/Chapter, termasuk HSI AbdullahRoy)
 - [ ] Link MyBrain diganti ke mybrain.id setelah domain aktif
+
+## Domain AHC
+
+Halaman `src/pages/beasiswa-ahc.astro` tayang di https://ahc.belajaragile.com (situs Firebase `ahc-belajaragile`), dibangun oleh `npm run build:ahc` ke `dist-ahc/`. `/beasiswa-ahc` di situs utama dialihkan (301) ke domain itu. `npm run deploy:firebase` men-deploy kedua situs sekaligus.

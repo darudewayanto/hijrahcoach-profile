@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "deploy:firebase": "SITE_URL=https://hijrahcoach.belajaragile.com astro build && npx -y firebase-tools@latest deploy --only hosting:hijrahcoach-belajaragile --project hade-community"
+    "build:ahc": "node scripts/build-ahc.mjs",
+    "deploy:firebase": "SITE_URL=https://hijrahcoach.belajaragile.com astro build && npm run build:ahc && npx -y firebase-tools@latest deploy --only hosting --project hade-community"
   },
   "dependencies": {
     "astro": "^7.3.8"

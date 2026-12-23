@@ -14,6 +14,9 @@ export const site = {
   instagram: "hijrahcoach",
   // Pendaftaran beasiswa AHC lewat Google Form (permintaan Coach Daru, 23 Okt 2026).
   ahcFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfQ1ArEhF8vjV_Sy6b8YOO1qMSrUyr4F-9LUks0CYrQHeW6iA/viewform",
+  // Halaman beasiswa AHC tayang di domain sendiri (permintaan Coach Daru, 23 Des 2026); halaman lain di mainUrl.
+  ahcUrl: "https://ahc.belajaragile.com",
+  mainUrl: "https://hijrahcoach.belajaragile.com",
   masterCoachUrl: "https://coachdaru.belajaragile.com",
   hadeUrl: "https://hade.belajaragile.com",
   coaUrl: "https://coa.belajaragile.com",

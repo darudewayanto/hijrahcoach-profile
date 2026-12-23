@@ -6,11 +6,11 @@ import Footer from "../components/Footer.astro";
 import WhatsAppFab from "../components/WhatsAppFab.astro";
 import { site } from "../data/site";
 
-interface Props { title?: string; description?: string }
-const { title, description = site.description } = Astro.props;
+interface Props { title?: string; description?: string; canonical?: string }
+const { title, description = site.description, canonical: canonicalProp } = Astro.props;
 const fullTitle = title ? `${title} · Hijrah Coach` : `Hijrah Coach · ${site.tagline}`;
 const siteUrl = Astro.site ?? new URL(site.url);
-const canonical = new URL(Astro.url.pathname, siteUrl).href;
+const canonical = canonicalProp ?? new URL(Astro.url.pathname, siteUrl).href;
 const ogImage = new URL(u("/og.jpg"), siteUrl).href;
 // Temporary hosts build with PUBLIC_NOINDEX=true so search engines skip them.
 const noindex = import.meta.env.PUBLIC_NOINDEX === "true";

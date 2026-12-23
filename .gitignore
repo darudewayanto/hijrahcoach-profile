@@ -1,5 +1,7 @@
 # build output
 dist/
+dist-ahc/
+.firebase/
 # generated types
 .astro/
 

@@ -1,9 +1,9 @@
 import type { APIRoute } from "astro";
 
-// Every page under src/pages except 404; URLs end with "/" to match the canonical tags.
+// Every page under src/pages except 404 and beasiswa-ahc (own domain, own sitemap: scripts/build-ahc.mjs); URLs end with "/" to match the canonical tags.
 const paths = Object.keys(import.meta.glob("./*.astro"))
   .map((f) => f.slice(2, -6))
-  .filter((p) => p !== "404")
+  .filter((p) => p !== "404" && p !== "beasiswa-ahc")
   .map((p) => (p === "index" ? "" : `${p}/`))
   .sort();
 
